@@ -68,14 +68,28 @@
 
 ### 📸 Screenshots
 
-> 🖼️ Add your own screenshots to the docs/screenshots folder and they will appear here.
+<img width="308" height="133" alt="Screenshot 2026-12-13 131717" src="https://github.com/user-attachments/assets/f3db53b7-ac68-496a-ad27-9a575c4c7e4a" />
+<img width="440" height="102" alt="Screenshot 2026-12-13 131400" src="https://github.com/user-attachments/assets/865a20a3-3e66-422d-a90d-2167ed480d3a" />
+<img width="422" height="111" alt="Screenshot 2026-12-13 131323" src="https://github.com/user-attachments/assets/0f30fa99-3b7c-473f-9930-17cd2439aee7" />
+<img width="285" height="95" alt="Screenshot 2026-12-13 131243" src="https://github.com/user-attachments/assets/3ddc2a88-5edd-4d4d-8e00-b79e944ed4bb" />
+<img width="195" height="93" alt="Screenshot 2026-12-13 130840" src="https://github.com/user-attachments/assets/c8468be8-32d8-4c62-af0f-dfd37cc1d8b5" />
+<img width="267" height="87" alt="Screenshot 2026-12-13 130736" src="https://github.com/user-attachments/assets/232154de-0751-4e24-9317-292270ac2be0" />
+<img width="238" height="91" alt="Screenshot 2026-12-13 130632" src="https://github.com/user-attachments/assets/fb1d0255-d60e-492f-9892-ed91648edd92" />
+<img width="338" height="95" alt="Screenshot 2026-12-13 130546" src="https://github.com/user-attachments/assets/1d29eaaa-a536-4f19-a1af-168b49ef1ecf" />
+<img width="407" height="90" alt="Screenshot 2026-12-13 130512" src="https://github.com/user-attachments/assets/b7feecea-df66-44bf-b342-e3836cca9f9d" />
+<img width="553" height="100" alt="Screenshot 2026-12-13 130429" src="https://github.com/user-attachments/assets/4dc3280e-8c95-4053-ae6f-a5c3dca763c1" />
+<img width="386" height="98" alt="Screenshot 2026-12-13 130341" src="https://github.com/user-attachments/assets/9917cc74-b6a0-4060-a7d2-70570e7322c1" />
+<img width="412" height="90" alt="Screenshot 2026-12-13 130225" src="https://github.com/user-attachments/assets/6a446b8d-aff0-4a21-9bb8-e48345dd28b3" />
+<img width="372" height="86" alt="Screenshot 2026-12-13 130118" src="https://github.com/user-attachments/assets/1fe28cf8-72e7-44fc-b3aa-25dfaca55053" />
+<img width="397" height="83" alt="Screenshot 2026-12-13 130019" src="https://github.com/user-attachments/assets/397c125a-dc43-443f-ab0b-3df3b8a9e689" />
+<img width="475" height="87" alt="Screenshot 2026-12-13 125823" src="https://github.com/user-attachments/assets/3f312257-1ca6-4b96-ab7c-95c9ce2060de" />
+<img width="560" height="116" alt="Screenshot 2026-12-13 125714" src="https://github.com/user-attachments/assets/4d367dc8-f5b5-49d2-ba28-36b7b805166e" />
+<img width="418" height="98" alt="Screenshot 2026-12-13 125658" src="https://github.com/user-attachments/assets/72853479-c0d7-42ea-95b6-b749367d0da2" />
+<img width="620" height="103" alt="Screenshot 2026-12-13 125636" src="https://github.com/user-attachments/assets/1dcac834-e8d6-4fcc-b836-9a6bef0f1540" />
+<img width="591" height="147" alt="Screenshot 2026-12-13 131751" src="https://github.com/user-attachments/assets/e9978567-3de1-451b-97c7-1f277ec15075" />
+<img width="446" height="130" alt="Screenshot 2026-12-13 131739" src="https://github.com/user-attachments/assets/d2a64b2b-87d1-42ea-9a89-84d4f897713d" />
+<img width="657" height="113" alt="Screenshot 2026-12-13 131729" src="https://github.com/user-attachments/assets/091e612b-a4e5-4668-8f5d-8e6203729328" />
 
-| # | 🔍 Step | 🖼️ Screenshot |
-|---|---|---|
-| 1 | 🏗️ Tables created | ![Tables](docs/screenshots/01-tables-created.png) |
-| 2 | 📥 Sample data inserted | ![Data](docs/screenshots/02-sample-data.png) |
-| 3 | 🔗 Join results | ![Joins](docs/screenshots/03-joins.png) |
-| 4 | 📊 Window and case results | ![Window](docs/screenshots/04-window-case.png) |
 
 ---
 
@@ -203,17 +217,7 @@ Three queries display every row in the Customers, Orders, and Employees tables.
 
 ## 🎬 Demo Video
 
-> 📹 **Watch the walkthrough:** *(add your video link here)*
 
-[![Demo Video](docs/screenshots/demo-thumbnail.png)](https://your-video-link-here)
-
-🎥 **Suggested recording outline (about 3 minutes):**
-
-1. 🏗️ `0:00` Introduce the project and its schema
-2. 📥 `0:30` Run the script and show the tables being created
-3. 🔗 `1:00` Compare the inner, left, and right joins
-4. 📊 `1:45` Show subqueries, window functions, and case logic
-5. ✅ `2:30` Wrap up
 
 ---
 
@@ -235,11 +239,6 @@ Three queries display every row in the Customers, Orders, and Employees tables.
 
 ---
 
-## 👤 Author
-
-**Pratham Jadav**
-📧 pratham.jadav@email.com
-💻 Computer Engineering Student
 
 ---
 
