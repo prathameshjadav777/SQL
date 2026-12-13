@@ -129,37 +129,23 @@ the four tables. You can inspect their contents with `SELECT` queries.
 
 ## 📸 Output Screenshots
 
-The previews below illustrate the expected table/report contents after
-the script's statements have run. They are **illustrative previews**,
-not direct captures from MySQL Workbench. Order dates are shown relative
-to `CURDATE()` because the SQL script calculates them dynamically.
+<img width="515" height="171" alt="Screenshot 2026-12-13 113503" src="https://github.com/user-attachments/assets/25bac72d-5b4c-480c-98e3-9f7e45bd397a" />
 
-### 👥 Customers
 
-![Customers output](c:\Users\ASUS Vivobook\OneDrive\Pictures\Screenshots\Screenshot 2026-12-13 113503.png)
+<img width="522" height="128" alt="Screenshot 2026-12-13 114105" src="https://github.com/user-attachments/assets/ffab5b44-c79c-4122-98e6-581390ab6be7" />
 
-![alt text](<Screenshot 2026-12-13 114119-1.png>)
+<img width="507" height="128" alt="Screenshot 2026-12-13 114119" src="https://github.com/user-attachments/assets/23755c20-3f39-450b-b72f-a209176d4949" />
 
-![alt text](<Screenshot 2026-12-13 114105-1.png>)
+<img width="532" height="118" alt="Screenshot 2026-12-13 114134" src="https://github.com/user-attachments/assets/dfbc830b-100b-44dc-b6d5-a39e8fb750ae" />
 
-![alt text](<Screenshot 2026-12-13 114134.png>)
+<img width="531" height="150" alt="Screenshot 2026-12-13 114148" src="https://github.com/user-attachments/assets/af0da486-31aa-4b00-9328-74918c6ec1ac" />
 
-![alt text](<Screenshot 2026-12-13 114148.png>)
+<img width="502" height="178" alt="Screenshot 2026-12-13 114259" src="https://github.com/user-attachments/assets/95bc9a56-9fd1-4fa7-8250-1c82a86d829f" />
 
-![alt text](<Screenshot 2026-12-13 114259.png>)
+<img width="447" height="173" alt="Screenshot 2026-12-13 114312" src="https://github.com/user-attachments/assets/68cabca4-cf43-426e-a59c-4802ede74caa" />
 
-![alt text](<Screenshot 2026-12-13 114312.png>)
 
 ## 🎬 Demo Video
-
-Add your recorded project walkthrough link here:
-
-**[▶️ Watch the DataDigger Demo](YOUR_DEMO_VIDEO_LINK_HERE)**
-
-Suggested demo flow: 1. Show the `DataDigger` schema and its four
-tables. 2. Open the `Customers`, `Orders`, `Products`, and
-`OrderDetails` tables. 3. Run a few filtering and aggregate queries. 4.
-Finish by running the four-table JOIN report.
 
 ## 📁 Project Files
 
