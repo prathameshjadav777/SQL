@@ -147,18 +147,18 @@ The script also includes **insert, select, update, and delete** tests on tempora
 ---
 
 ## 🖼️ Output Screenshots
-
-> 📸 Add your screenshots to the `docs/screenshots/` folder and update the links below.
-
-| Screenshot | Preview |
-|---|---|
-| 🏗️ Database and table creation | ![Table creation](docs/screenshots/01-table-creation.png) |
-| 🧑‍🎓 Students table output | ![Students output](docs/screenshots/02-students-output.png) |
-| 📖 Course enrollment query | ![Course enrollment](docs/screenshots/03-course-enrollment.png) |
-| 📊 Aggregate results | ![Aggregates](docs/screenshots/04-aggregates.png) |
-| 🪟 Window function output | ![Window function](docs/screenshots/05-window-function.png) |
-
-🔗 **Live links:** Add links to your hosted screenshots, GitHub Gist, or demo video here.
+<img width="497" height="247" alt="Screenshot 2026-12-20 123932" src="https://github.com/user-attachments/assets/f018f33a-3fb2-4ee9-9fcf-8ab5bd6a8655" />
+<img width="587" height="240" alt="Screenshot 2026-12-20 123903" src="https://github.com/user-attachments/assets/a2460fab-1e53-44a0-a104-f7ebbe80958f" />
+<img width="257" height="90" alt="Screenshot 2026-12-20 123834" src="https://github.com/user-attachments/assets/f0f791e9-3e28-4dc2-8cc9-8a7b58f83515" />
+<img width="530" height="241" alt="Screenshot 2026-12-20 123812" src="https://github.com/user-attachments/assets/46212df9-ee88-4f0e-81fc-6e63d6e893d1" />
+<img width="312" height="247" alt="Screenshot 2026-12-20 123748" src="https://github.com/user-attachments/assets/9b11cca6-5514-47b4-9284-b8d2e314aac6" />
+<img width="388" height="250" alt="Screenshot 2026-12-20 123718" src="https://github.com/user-attachments/assets/081665da-db99-4574-a04b-5efe163c6542" />
+<img width="437" height="242" alt="Screenshot 2026-12-20 123649" src="https://github.com/user-attachments/assets/daaeb7c6-4f50-47dc-a035-e7b64753a0c9" />
+<img width="393" height="80" alt="Screenshot 2026-12-20 123621" src="https://github.com/user-attachments/assets/e9d8fab0-7b2a-41ba-90a2-51135553d86f" />
+<img width="173" height="60" alt="Screenshot 2026-12-20 123555" src="https://github.com/user-attachments/assets/0f63b5bd-605c-4ee6-b529-910b8ec564ff" />
+<img width="217" height="55" alt="Screenshot 2026-12-20 123531" src="https://github.com/user-attachments/assets/fe152781-22e3-4e58-84dc-b6c634b1be03" />
+<img width="317" height="242" alt="Screenshot 2026-12-20 123503" src="https://github.com/user-attachments/assets/f3d0b8d1-cf97-496f-837e-29540eed5369" />
+<img width="307" height="166" alt="Screenshot 2026-12-20 123430" src="https://github.com/user-attachments/assets/c1e725af-7c82-4437-b18f-4db17b528e8d" />
 
 ---
 
@@ -172,17 +172,11 @@ The script also includes **insert, select, update, and delete** tests on tempora
 
 ---
 
-## 📄 License
-
-This project is for **educational purposes**.
-Feel free to learn from it, adapt it, and build on it. ⭐
 
 ---
 
 <div align="center">
 
-### ⭐ If you found this useful, consider giving it a star! ⭐
 
-Made with ❤️ and lots of ☕ by **[Your Name]**
 
 </div>
